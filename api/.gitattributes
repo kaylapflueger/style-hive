@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.go text eol=lf diff=golang
+go.mod text eol=lf
+go.sum text eol=lf
+
+vendor/** linguist-vendored
+*.pb.go linguist-generated=true
+*_gen.go linguist-generated=true
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
